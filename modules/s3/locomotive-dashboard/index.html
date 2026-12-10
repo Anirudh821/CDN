@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Locomotive Health Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loginScreen">
+
+        <div class="login-box">
+
+            <h1>Locomotive Health Monitoring Portal</h1>
+
+            <input type="email" placeholder="Enter Email">
+
+            <input type="password" placeholder="Enter Password">
+
+            <button onclick="showDashboard()">
+                Login
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="dashboardScreen">
+
+        <header>
+            <h2>Fleet Health Dashboard</h2>
+        </header>
+
+        <div class="cards">
+
+            <div class="card blue">
+                <h3>Total Locomotives</h3>
+                <h1>124</h1>
+            </div>
+
+            <div class="card green">
+                <h3>Healthy</h3>
+                <h1>110</h1>
+            </div>
+
+            <div class="card orange">
+                <h3>Warning</h3>
+                <h1>10</h1>
+            </div>
+
+            <div class="card red">
+                <h3>Critical</h3>
+                <h1>4</h1>
+            </div>
+
+        </div>
+
+        <div class="incidents">
+
+            <h2>Recent Incidents</h2>
+
+            <ul>
+                <li>Overspeed Event - Locomotive 1001</li>
+                <li>Brake Event - Locomotive 1015</li>
+                <li>Communication Loss - Locomotive 1022</li>
+                <li>Battery Alert - Locomotive 1008</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
